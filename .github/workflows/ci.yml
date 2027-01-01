@@ -1,0 +1,59 @@
+# SPDX-License-Identifier: MIT
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: unit, vectors, properties, parity, CLI
+        run: python -m unittest discover -s tests -v
+      - name: CLI smoke
+        run: |
+          test "$(python -m aescii name-encode 'scoræ' --profile hf)" = "scorae"
+          test "$(python -m aescii name-decode 'a.erial')" = "aerial"
+          head -c 4096 /dev/urandom > r.bin
+          python -m aescii bytes-encode --wrap 64 r.bin | python -m aescii bytes-decode --wrapped | cmp - r.bin
+
+  node:
+    name: node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ["22", "24"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+      - name: vectors and properties
+        run: node --test js/test.mjs
+      - name: playground ships the tested module
+        run: cmp js/aescii.mjs docs/aescii.js

@@ -1,0 +1,690 @@
+{
+ "valid": [
+  {
+   "name": "scoræ",
+   "slug": "scorae",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "æscii",
+   "slug": "aescii",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "aescii",
+   "slug": "a.escii",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "aerial",
+   "slug": "a.erial",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "Æther",
+   "slug": "AEther",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "æ",
+   "slug": "ae",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "Æ",
+   "slug": "AE",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "ae",
+   "slug": "a.e",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "AE",
+   "slug": "A.E",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "Ae",
+   "slug": "A.e",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "aE",
+   "slug": "a.E",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "aeae",
+   "slug": "a.ea.e",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "aæe",
+   "slug": "aaee",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "æ.e",
+   "slug": "ae.e",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "æe",
+   "slug": "aee",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "aæ",
+   "slug": "aae",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "ææ",
+   "slug": "aeae",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "æÆ",
+   "slug": "aeAE",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "a.æ",
+   "slug": "a.ae",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "a.a",
+   "slug": "a.a",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "molt-photos",
+   "slug": "molt-photos",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "Orbit_Score_0.1",
+   "slug": "Orbit_Score_0.1",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "_x_",
+   "slug": "_x_",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "æ.",
+   "slug": "ae.",
+   "profiles": [
+    "github"
+   ]
+  },
+  {
+   "name": "-æ",
+   "slug": "-ae",
+   "profiles": [
+    "github"
+   ]
+  },
+  {
+   "name": "a..æ",
+   "slug": "a..ae",
+   "profiles": [
+    "github"
+   ]
+  },
+  {
+   "name": "x--y",
+   "slug": "x--y",
+   "profiles": [
+    "github"
+   ]
+  },
+  {
+   "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "slug": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "slug": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "profiles": [
+    "github"
+   ]
+  },
+  {
+   "name": "ææææææææææææææææææææææææææææææææææææææææææææææææ",
+   "slug": "aeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeae",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "ææææææææææææææææææææææææææææææææææææææææææææææææææ",
+   "slug": "aeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeae",
+   "profiles": [
+    "github"
+   ]
+  },
+  {
+   "name": "aeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeae",
+   "slug": "a.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.ea.e",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "git",
+   "slug": "git",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  },
+  {
+   "name": "x.gitx",
+   "slug": "x.gitx",
+   "profiles": [
+    "github",
+    "hf"
+   ]
+  }
+ ],
+ "invalid_encode": [
+  {
+   "name": "",
+   "profile": "github",
+   "error": "E_NAME_EMPTY"
+  },
+  {
+   "name": "a.e",
+   "profile": "github",
+   "error": "E_NAME_RESERVED_SEQ",
+   "position": 0
+  },
+  {
+   "name": "scora.e",
+   "profile": "hf",
+   "error": "E_NAME_RESERVED_SEQ",
+   "position": 4
+  },
+  {
+   "name": "xA.E",
+   "profile": "github",
+   "error": "E_NAME_RESERVED_SEQ",
+   "position": 1
+  },
+  {
+   "name": "a.E",
+   "profile": null,
+   "error": "E_NAME_RESERVED_SEQ",
+   "position": 0
+  },
+  {
+   "name": "A.e",
+   "profile": null,
+   "error": "E_NAME_RESERVED_SEQ",
+   "position": 0
+  },
+  {
+   "name": "æa.e",
+   "profile": "github",
+   "error": "E_NAME_RESERVED_SEQ",
+   "position": 1
+  },
+  {
+   "name": "scorа",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 4,
+   "note": "Cyrillic а U+0430"
+  },
+  {
+   "name": "ｓcoræ",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 0,
+   "note": "fullwidth s"
+  },
+  {
+   "name": "a\u0306",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 1,
+   "note": "NFD; NFC is ă, not ASCII"
+  },
+  {
+   "name": "æ\u0301",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 1,
+   "note": "NFC is ǽ"
+  },
+  {
+   "name": "ǽ",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 0,
+   "note": "ǽ precomposed"
+  },
+  {
+   "name": "\u212a",
+   "profile": "github",
+   "error": "E_NAME_NOT_NFC",
+   "position": 0,
+   "note": "KELVIN SIGN, NFC is K"
+  },
+  {
+   "name": "ok\u212a",
+   "profile": "hf",
+   "error": "E_NAME_NOT_NFC",
+   "position": 2
+  },
+  {
+   "name": "\u212b",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 0,
+   "note": "ANGSTROM SIGN, NFC Å"
+  },
+  {
+   "name": "sco\u200dræ",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 3,
+   "note": "ZWJ"
+  },
+  {
+   "name": "sco\u200cræ",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 3,
+   "note": "ZWNJ"
+  },
+  {
+   "name": "\u202escoræ",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 0,
+   "note": "RLO"
+  },
+  {
+   "name": "scor æ",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 4
+  },
+  {
+   "name": "a/b",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 1
+  },
+  {
+   "name": "Αther",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 0,
+   "note": "Greek Alpha"
+  },
+  {
+   "name": "ı",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 0,
+   "note": "dotless i"
+  },
+  {
+   "name": "straße",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 4
+  },
+  {
+   "name": "x😀",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 1
+  },
+  {
+   "name": "😀\u202e",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 0
+  },
+  {
+   "name": "x\ud800",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 1,
+   "note": "lone surrogate"
+  },
+  {
+   "name": "tab\t",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 3
+  },
+  {
+   "name": "æ\ufe0f",
+   "profile": "github",
+   "error": "E_NAME_CHAR",
+   "position": 1,
+   "note": "variation selector"
+  },
+  {
+   "name": "æ.",
+   "profile": "hf",
+   "error": "E_PROFILE_EDGE",
+   "position": 2
+  },
+  {
+   "name": "-x",
+   "profile": "hf",
+   "error": "E_PROFILE_EDGE",
+   "position": 0
+  },
+  {
+   "name": ".x",
+   "profile": "hf",
+   "error": "E_PROFILE_EDGE",
+   "position": 0
+  },
+  {
+   "name": "a..æ",
+   "profile": "hf",
+   "error": "E_PROFILE_RUN",
+   "position": 1
+  },
+  {
+   "name": "x--y",
+   "profile": "hf",
+   "error": "E_PROFILE_RUN",
+   "position": 1
+  },
+  {
+   "name": ".",
+   "profile": "github",
+   "error": "E_PROFILE_RESERVED"
+  },
+  {
+   "name": "..",
+   "profile": "github",
+   "error": "E_PROFILE_RESERVED"
+  },
+  {
+   "name": ".",
+   "profile": "hf",
+   "error": "E_PROFILE_EDGE",
+   "position": 0
+  },
+  {
+   "name": "..",
+   "profile": "hf",
+   "error": "E_PROFILE_RUN",
+   "position": 0
+  },
+  {
+   "name": "scoræ.git",
+   "profile": "github",
+   "error": "E_PROFILE_GIT_SUFFIX",
+   "position": 6
+  },
+  {
+   "name": "x.GIT",
+   "profile": "hf",
+   "error": "E_PROFILE_GIT_SUFFIX",
+   "position": 1
+  },
+  {
+   "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "profile": "github",
+   "error": "E_PROFILE_LENGTH"
+  },
+  {
+   "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "profile": "hf",
+   "error": "E_PROFILE_LENGTH"
+  },
+  {
+   "name": "æææææææææææææææææææææææææææææææææææææææææææææææææææ",
+   "profile": "github",
+   "error": "E_PROFILE_LENGTH",
+   "note": "encoding doubles æ"
+  },
+  {
+   "name": "aeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeae",
+   "profile": "github",
+   "error": "E_PROFILE_LENGTH",
+   "note": "68 chars become 102"
+  },
+  {
+   "gen": {
+    "repeat": "x",
+    "count": 256
+   },
+   "profile": "github",
+   "error": "E_PROFILE_LENGTH"
+  },
+  {
+   "gen": {
+    "repeat": "x",
+    "count": 257
+   },
+   "profile": "github",
+   "error": "E_NAME_TOO_LONG"
+  },
+  {
+   "gen": {
+    "repeat": "😀",
+    "count": 300
+   },
+   "profile": "github",
+   "error": "E_NAME_TOO_LONG"
+  },
+  {
+   "gen": {
+    "repeat": "x",
+    "count": 1000000
+   },
+   "profile": null,
+   "error": "E_NAME_TOO_LONG"
+  },
+  {
+   "name": "x",
+   "profile": "gitlab",
+   "error": "E_PROFILE_UNKNOWN"
+  }
+ ],
+ "invalid_decode": [
+  {
+   "slug": "",
+   "profile": "github",
+   "error": "E_NAME_EMPTY"
+  },
+  {
+   "slug": "Ae",
+   "profile": "github",
+   "error": "E_NAME_MIXED_PAIR",
+   "position": 0
+  },
+  {
+   "slug": "saE",
+   "profile": "hf",
+   "error": "E_NAME_MIXED_PAIR",
+   "position": 1
+  },
+  {
+   "slug": "scoraé",
+   "profile": "github",
+   "error": "E_PROFILE_CHAR",
+   "position": 5
+  },
+  {
+   "slug": "scoræ",
+   "profile": null,
+   "error": "E_PROFILE_CHAR",
+   "position": 4
+  },
+  {
+   "slug": "a b",
+   "profile": "github",
+   "error": "E_PROFILE_CHAR",
+   "position": 1
+  },
+  {
+   "slug": "ae.",
+   "profile": "hf",
+   "error": "E_PROFILE_EDGE",
+   "position": 2
+  },
+  {
+   "slug": "a--b",
+   "profile": "hf",
+   "error": "E_PROFILE_RUN",
+   "position": 1
+  },
+  {
+   "slug": "x.git",
+   "profile": "github",
+   "error": "E_PROFILE_GIT_SUFFIX",
+   "position": 1
+  },
+  {
+   "slug": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "profile": "github",
+   "error": "E_PROFILE_LENGTH"
+  },
+  {
+   "gen": {
+    "repeat": "x",
+    "count": 300
+   },
+   "profile": null,
+   "error": "E_NAME_TOO_LONG",
+   "note": "decoded name over 256"
+  },
+  {
+   "gen": {
+    "repeat": "x",
+    "count": 769
+   },
+   "profile": null,
+   "error": "E_NAME_TOO_LONG"
+  }
+ ],
+ "decode_valid": [
+  {
+   "slug": "ae.",
+   "profile": "github",
+   "name": "æ."
+  },
+  {
+   "slug": "a.e.e",
+   "profile": "github",
+   "name": "ae.e"
+  },
+  {
+   "slug": "a.a.e",
+   "profile": "github",
+   "name": "a.ae"
+  },
+  {
+   "slug": "a..e",
+   "profile": "github",
+   "name": "a..e"
+  },
+  {
+   "slug": "aa.e",
+   "profile": "hf",
+   "name": "aae"
+  },
+  {
+   "slug": "AEAE",
+   "profile": "hf",
+   "name": "ÆÆ"
+  }
+ ],
+ "limits": {
+  "max_name_chars": 256,
+  "github_max": 100,
+  "hf_max": 96
+ }
+}

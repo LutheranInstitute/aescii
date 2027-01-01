@@ -1,0 +1,193 @@
+{
+ "valid": [
+  "",
+  "hola\n",
+  "scoræ · partitura\nsegunda línea\n",
+  "⠁⠂⠃ braille is text",
+  "familia 👨\u200d👩\u200d👧 (ZWJ is allowed in text)",
+  "क्\u200dष",
+  "مرحبا",
+  "trailing spaces   \n",
+  "Æ æ « » ¿ ¡ ñ",
+  "\n\n\n"
+ ],
+ "invalid": [
+  {
+   "text": "\t",
+   "error": "E_TEXT_CONTROL",
+   "line": 1,
+   "col": 1
+  },
+  {
+   "text": "a\r\nb",
+   "error": "E_TEXT_CONTROL",
+   "line": 1,
+   "col": 2
+  },
+  {
+   "text": "x\u0000",
+   "error": "E_TEXT_CONTROL",
+   "line": 1,
+   "col": 2
+  },
+  {
+   "text": "del\u007f",
+   "error": "E_TEXT_CONTROL",
+   "line": 1,
+   "col": 4
+  },
+  {
+   "text": "nel\u0085",
+   "error": "E_TEXT_CONTROL",
+   "line": 1,
+   "col": 4
+  },
+  {
+   "text": "ok\n\u001b[31m",
+   "error": "E_TEXT_CONTROL",
+   "line": 2,
+   "col": 1
+  },
+  {
+   "text": "abc\u202edef",
+   "error": "E_TEXT_BIDI",
+   "line": 1,
+   "col": 4
+  },
+  {
+   "text": "\u2066x",
+   "error": "E_TEXT_BIDI",
+   "line": 1,
+   "col": 1
+  },
+  {
+   "text": "\u061c",
+   "error": "E_TEXT_BIDI",
+   "line": 1,
+   "col": 1
+  },
+  {
+   "text": "zero\u200bwidth",
+   "error": "E_TEXT_INVISIBLE",
+   "line": 1,
+   "col": 5
+  },
+  {
+   "text": "x\u2060",
+   "error": "E_TEXT_INVISIBLE",
+   "line": 1,
+   "col": 2
+  },
+  {
+   "text": "\ufeffhola",
+   "error": "E_TEXT_BOM",
+   "line": 1,
+   "col": 1
+  },
+  {
+   "text": "x\ufeff",
+   "error": "E_TEXT_INVISIBLE",
+   "line": 1,
+   "col": 2
+  },
+  {
+   "text": "a\u2028b",
+   "error": "E_TEXT_SEPARATOR",
+   "line": 1,
+   "col": 2
+  },
+  {
+   "text": "e\u0301",
+   "error": "E_TEXT_NOT_NFC",
+   "line": 1
+  },
+  {
+   "text": "ok\na\u0306",
+   "error": "E_TEXT_NOT_NFC",
+   "line": 2
+  },
+  {
+   "text": "x\ud800",
+   "error": "E_TEXT_SURROGATE",
+   "line": 1,
+   "col": 2
+  },
+  {
+   "text": "😀\t",
+   "error": "E_TEXT_CONTROL",
+   "line": 1,
+   "col": 2
+  }
+ ],
+ "canonicalize": [
+  {
+   "hex": "efbbbf686f6c610d0a",
+   "out_hex": "686f6c610a"
+  },
+  {
+   "hex": "65cc81",
+   "out_hex": "c3a9"
+  },
+  {
+   "hex": "610d0a620d0a",
+   "out_hex": "610a620a"
+  },
+  {
+   "hex": "",
+   "out_hex": ""
+  },
+  {
+   "hex": "610d62",
+   "error": "E_TEXT_CONTROL",
+   "line": 1,
+   "col": 2
+  },
+  {
+   "hex": "c328",
+   "error": "E_TEXT_UTF8",
+   "position": 0
+  },
+  {
+   "hex": "c0af",
+   "error": "E_TEXT_UTF8",
+   "position": 0
+  },
+  {
+   "hex": "eda080",
+   "error": "E_TEXT_UTF8",
+   "position": 0
+  },
+  {
+   "hex": "61e282",
+   "error": "E_TEXT_UTF8",
+   "position": 1
+  },
+  {
+   "hex": "61f5",
+   "error": "E_TEXT_UTF8",
+   "position": 1
+  },
+  {
+   "hex": "f4908080",
+   "error": "E_TEXT_UTF8",
+   "position": 0
+  },
+  {
+   "hex": "ff",
+   "error": "E_TEXT_UTF8",
+   "position": 0
+  },
+  {
+   "hex": "0961",
+   "error": "E_TEXT_CONTROL",
+   "line": 1,
+   "col": 1
+  },
+  {
+   "hex": "efbbbfefbbbf61",
+   "error": "E_TEXT_BOM",
+   "line": 1,
+   "col": 1
+  }
+ ]
+}

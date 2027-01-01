@@ -1,0 +1,16 @@
+«æscii» · ASCII for the agentic code-mode era
+Copyright (c) 2027 Yæl Méndez and the Lutheran Institute
+
+Code (aescii/, js/, tests/, tools/, docs/*.js, docs/*.html, docs/*.css, .github/):
+  MIT License, see LICENSE.
+
+Specification text (SPEC.md and the prose of README.md, REVIEW.md, SECURITY.md,
+CONTRIBUTING.md, CHANGELOG.md) and the conformance vectors (vectors/*.json):
+  Creative Commons Attribution 4.0 International (CC BY 4.0),
+  https://creativecommons.org/licenses/by/4.0/
+  Attribution: «æscii» 0.1 specification, Yæl Méndez · Lutheran Institute ·
+  https://github.com/LutheranInstitute/aescii
+
+Orbit Score 0.1 is a separate specification by Yæl Méndez and is referenced,
+not included. Repository naming rules are cited from GitHub Docs and from
+huggingface_hub (Apache-2.0); no code from either is included.

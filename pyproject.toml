@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: MIT
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aescii"
+version = "0.1.0"
+description = "«æscii» · ASCII for the agentic code-mode era · people read it, agents write it, machines run it"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT (code); CC BY 4.0 (specification text)" }
+authors = [{ name = "Yæl Méndez" }]
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+
+[project.urls]
+Homepage = "https://github.com/LutheranInstitute/aescii"
+Specification = "https://github.com/LutheranInstitute/aescii/blob/main/SPEC.md"
+
+[project.scripts]
+aescii = "aescii.__main__:main"
+
+[tool.setuptools]
+packages = ["aescii"]

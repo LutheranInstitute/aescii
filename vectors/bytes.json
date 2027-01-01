@@ -1,0 +1,248 @@
+{
+ "valid": [
+  {
+   "name": "empty",
+   "hex": "",
+   "text": ""
+  },
+  {
+   "name": "hola",
+   "hex": "686f6c61",
+   "text": "⡨⡯⡬⡡"
+  },
+  {
+   "name": "all 256 byte values",
+   "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+   "text": "⠀⠁⠂⠃⠄⠅⠆⠇⠈⠉⠊⠋⠌⠍⠎⠏⠐⠑⠒⠓⠔⠕⠖⠗⠘⠙⠚⠛⠜⠝⠞⠟⠠⠡⠢⠣⠤⠥⠦⠧⠨⠩⠪⠫⠬⠭⠮⠯⠰⠱⠲⠳⠴⠵⠶⠷⠸⠹⠺⠻⠼⠽⠾⠿⡀⡁⡂⡃⡄⡅⡆⡇⡈⡉⡊⡋⡌⡍⡎⡏⡐⡑⡒⡓⡔⡕⡖⡗⡘⡙⡚⡛⡜⡝⡞⡟⡠⡡⡢⡣⡤⡥⡦⡧⡨⡩⡪⡫⡬⡭⡮⡯⡰⡱⡲⡳⡴⡵⡶⡷⡸⡹⡺⡻⡼⡽⡾⡿⢀⢁⢂⢃⢄⢅⢆⢇⢈⢉⢊⢋⢌⢍⢎⢏⢐⢑⢒⢓⢔⢕⢖⢗⢘⢙⢚⢛⢜⢝⢞⢟⢠⢡⢢⢣⢤⢥⢦⢧⢨⢩⢪⢫⢬⢭⢮⢯⢰⢱⢲⢳⢴⢵⢶⢷⢸⢹⢺⢻⢼⢽⢾⢿⣀⣁⣂⣃⣄⣅⣆⣇⣈⣉⣊⣋⣌⣍⣎⣏⣐⣑⣒⣓⣔⣕⣖⣗⣘⣙⣚⣛⣜⣝⣞⣟⣠⣡⣢⣣⣤⣥⣦⣧⣨⣩⣪⣫⣬⣭⣮⣯⣰⣱⣲⣳⣴⣵⣶⣷⣸⣹⣺⣻⣼⣽⣾⣿"
+  },
+  {
+   "name": "all 256 reversed",
+   "hex": "fffefdfcfbfaf9f8f7f6f5f4f3f2f1f0efeeedecebeae9e8e7e6e5e4e3e2e1e0dfdedddcdbdad9d8d7d6d5d4d3d2d1d0cfcecdcccbcac9c8c7c6c5c4c3c2c1c0bfbebdbcbbbab9b8b7b6b5b4b3b2b1b0afaeadacabaaa9a8a7a6a5a4a3a2a1a09f9e9d9c9b9a999897969594939291908f8e8d8c8b8a898887868584838281807f7e7d7c7b7a797877767574737271706f6e6d6c6b6a696867666564636261605f5e5d5c5b5a595857565554535251504f4e4d4c4b4a494847464544434241403f3e3d3c3b3a393837363534333231302f2e2d2c2b2a292827262524232221201f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+   "text": "⣿⣾⣽⣼⣻⣺⣹⣸⣷⣶⣵⣴⣳⣲⣱⣰⣯⣮⣭⣬⣫⣪⣩⣨⣧⣦⣥⣤⣣⣢⣡⣠⣟⣞⣝⣜⣛⣚⣙⣘⣗⣖⣕⣔⣓⣒⣑⣐⣏⣎⣍⣌⣋⣊⣉⣈⣇⣆⣅⣄⣃⣂⣁⣀⢿⢾⢽⢼⢻⢺⢹⢸⢷⢶⢵⢴⢳⢲⢱⢰⢯⢮⢭⢬⢫⢪⢩⢨⢧⢦⢥⢤⢣⢢⢡⢠⢟⢞⢝⢜⢛⢚⢙⢘⢗⢖⢕⢔⢓⢒⢑⢐⢏⢎⢍⢌⢋⢊⢉⢈⢇⢆⢅⢄⢃⢂⢁⢀⡿⡾⡽⡼⡻⡺⡹⡸⡷⡶⡵⡴⡳⡲⡱⡰⡯⡮⡭⡬⡫⡪⡩⡨⡧⡦⡥⡤⡣⡢⡡⡠⡟⡞⡝⡜⡛⡚⡙⡘⡗⡖⡕⡔⡓⡒⡑⡐⡏⡎⡍⡌⡋⡊⡉⡈⡇⡆⡅⡄⡃⡂⡁⡀⠿⠾⠽⠼⠻⠺⠹⠸⠷⠶⠵⠴⠳⠲⠱⠰⠯⠮⠭⠬⠫⠪⠩⠨⠧⠦⠥⠤⠣⠢⠡⠠⠟⠞⠝⠜⠛⠚⠙⠘⠗⠖⠕⠔⠓⠒⠑⠐⠏⠎⠍⠌⠋⠊⠉⠈⠇⠆⠅⠄⠃⠂⠁⠀"
+  },
+  {
+   "name": "random 1024 (seed 1517)",
+   "hex": "cbf90b9f601141bd6e62ff072173fad61321650c058a321a9714951d038ed6a0eabcf0ae7b99b7d126f8bf3d6e190769e6b15d63c17718d0078bb4e22486bce4b70063d610feda2afff1b18c84c67ad248e3c711757cb486599d381ff970fd476986b10fc2e0a739c3b5981db3d793f5f7c3e95bf50e8be99dab056c83686ed28bcbb1b3456bb217b069e7a20a7bb17e7b66e9af016b9fd77e2fcf4c714b1c2a023c71400428b887fe1f894150e43ae8a40fd4daaae087479694982363e0474cb15feea286821bd6c768de51472d07f601068f12de1a7948b65b2558bcb5fe55e612e68e0f3248907e2f834aab512d64bf65b623d75f8914ae2c14ac6084f6fedd359a927de446070f1fcad748a10bcba2d2b23d7b0aef4c6bfddcda7ce4899ad56dfe22e85f967c354e8f07b500132d6b07680e1a9b1e38911d3ead3b424b95f55d626d174286eb8a4e67d78e61396df5026243276776a3f16264c83a90c8ddf41bd7d89518c1bf8bf0c319964f270b4044028b1e677a596e770388c3d96634e588bbc477fb4474787324c6ebd417bbf7f67bcff709e470c490595a57d9ad62f82a24d2e3a580f32980bb13c05cc380404765bb375f08cc3f6eea08d574f277f3dbf06175358fd8c0c0a593fbf22e7a068db1e38a52481310557b9ea6e5adc771a83186b57c9ac5c538d86eb752f39421a2a5bcc92b5341220ca81a9ae13a287225aff7338e7ad4716ea585860b4eb647c6b480102cc053a18803d0b1cc32d475068c2ca01172fdcad043242973df934e9cb03c7818a6d2b68ec87b7523331b3e08e1d77a833abcc573b512dfc880271bd11ebbe5aa2ec00aea60cb16ba881a95c43b6f9e1213e4d8cf4e49d62b3f4a2af63fa9043a8e55e9621ceefe9c7e97d32ee28010f8e0107d94b4a98765b3b934bc23b3b2d5a92ce358cef8f44a4b0466947648e518757ee52742bffbeddf26e640f822842c2b7bbbdab4f21c1f46c3998a4f9aa3f1d49bcf7dbb68c6bfe91a8a5bb7abfc07c1ba59fffc936fa54e84f279a668efaa4cefc2ce1d54f98da90d10468b181209ac0c6e4669031956142df65c76b9f49907bacb4884ebf3af1cf15efccf77e49227d19e7a99cedb55da7026d5b7a1a7ac9def8624447b649357ac5ed31efc1d4a81ba9876e8de864393ba20cfa6c69afe0a434c69df430256e6e1ca8f47731e3b02be5c81c9127ec4784494e970f195f9f1d141c364bc379b823f0ebb819747c2570689ae5d41d81984eea34cf1f80cd458a19b84381e71003ce54bdfd614c7747042ef4c432e251370ebf2679fd3c4a9c677848a5e8e6ced0d5bc5a4167d8b1ee5d94558a2db5498d0921b8858904350376f5dd017e3df8c7a24f84380b62447b07016e093710b20f66a000b14dd08e184bd7b2c00843073ba8f9db93f8e5e3ae6919b49eb7a3e435a0a",
+   "text": "⣋⣹⠋⢟⡠⠑⡁⢽⡮⡢⣿⠇⠡⡳⣺⣖⠓⠡⡥⠌⠅⢊⠲⠚⢗⠔⢕⠝⠃⢎⣖⢠⣪⢼⣰⢮⡻⢙⢷⣑⠦⣸⢿⠽⡮⠙⠇⡩⣦⢱⡝⡣⣁⡷⠘⣐⠇⢋⢴⣢⠤⢆⢼⣤⢷⠀⡣⣖⠐⣾⣚⠪⣿⣱⢱⢌⢄⣆⡺⣒⡈⣣⣇⠑⡵⡼⢴⢆⡙⢝⠸⠟⣹⡰⣽⡇⡩⢆⢱⠏⣂⣠⢧⠹⣃⢵⢘⠝⢳⣗⢓⣵⣷⣃⣩⡛⣵⠎⢋⣩⢝⢫⠅⡬⢃⡨⡮⣒⢋⣋⢱⢳⡅⡫⢲⠗⢰⡩⣧⢢⠊⡻⢱⡾⡻⡦⣩⢯⠁⡫⢟⣗⡾⠯⣏⡌⡱⡋⠜⠪⠂⠼⡱⡀⠄⠨⢸⢇⣾⠟⢉⡁⡐⣤⠺⣨⢤⠏⣔⣚⢪⣠⢇⡇⢖⢔⢘⠣⡣⣠⡇⡌⢱⡟⣮⢢⢆⢂⠛⣖⣇⡨⣞⡑⡇⠭⠇⣶⠁⠆⢏⠒⣞⠚⡹⡈⢶⡛⠥⡘⢼⢵⣾⡕⣦⠒⣦⢎⠏⠲⡈⢐⡾⠯⢃⡊⢫⡑⠭⡤⢿⡥⢶⠣⣗⡟⢉⠔⢮⠬⠔⢬⡠⢄⣶⣾⣝⠵⢚⢒⡽⣤⡆⠇⠏⠟⣊⣗⡈⢡⠋⣋⢢⣒⢲⠽⡻⠊⣯⡌⡫⣽⣜⣚⡼⣤⢉⢚⣕⡭⣾⠢⣨⡟⢖⡼⠵⡎⢏⠇⢵⠀⠓⠭⡫⠇⡨⠎⠚⢛⠞⠸⢑⠝⠾⢭⠻⡂⡋⢕⣵⡝⡢⡭⠗⡂⢆⣫⢊⡎⡧⣗⢎⡡⠹⡭⣵⠂⡢⡃⠧⡧⡶⢣⣱⡢⡤⣈⠺⢐⣈⣝⣴⠛⣗⣘⢕⠘⣁⢿⢋⣰⣃⠙⢖⡏⠧⠋⡀⡄⠂⢋⠞⡧⡺⡙⡮⡷⠃⢈⣃⣙⡦⠴⣥⢈⢻⣄⡷⣻⡄⡴⡸⡳⠤⣆⣫⣔⠗⢻⣷⣶⡻⣏⣷⠉⣤⡰⣄⢐⡙⡚⡗⣙⢭⡢⣸⠪⠤⣒⣣⢥⢀⣳⠩⢀⢻⠓⣀⡜⣃⢀⡀⡇⡥⢻⠷⡟⠈⣌⠿⡮⣪⠈⣕⡴⣲⡷⣳⣛⣰⡡⡵⠵⢏⣘⣀⣀⢥⢓⣻⣲⠮⡺⠆⢍⢱⣣⢊⡒⡈⠓⠐⡕⡻⢞⢦⣥⢭⣇⡱⢨⠱⢆⢵⡼⢚⣅⣅⠸⣘⡮⢷⡒⣳⢔⠡⢢⢥⢼⣉⠫⡓⡁⠢⠌⢨⠚⢚⣡⠺⠨⡲⠥⢯⣷⠳⢎⡺⣔⡱⡮⢥⢅⢆⠋⡎⢶⡇⣆⢴⢀⠐⠬⣀⡓⢡⢈⠃⣐⢱⣌⠲⣔⡵⠆⢌⠬⢠⠑⡲⣽⣊⣐⡃⠤⠩⡳⣟⢓⡎⢜⢰⠼⡸⠘⢦⣒⢶⢎⣈⡻⡵⠣⠳⠛⠾⠈⣡⣗⡺⢃⠺⢼⣅⡳⢵⠒⣟⣈⢀⠧⠛⣑⠞⢻⣥⢪⠮⣀⠊⣪⡠⣋⠖⢺⢈⠚⢕⣄⠻⡯⢞⠒⠓⣤⣘⣏⡎⡉⣖⠫⠿⡊⠪⣶⠿⢩⠄⠺⢎⡕⣩⡢⠜⣮⣾⢜⡾⢗⣓⠮⣢⢀⠐⣸⣠⠐⡽⢔⢴⢩⢇⡥⢳⢹⠴⢼⠣⢳⢲⣕⢩⠬⣣⡘⣎⣸⣴⡊⡋⠄⡦⢔⡶⡈⣥⠘⡵⡾⣥⠧⡂⢿⣻⣭⣟⠦⣦⡀⣸⠢⢄⠬⠫⡻⢻⣚⢴⣲⠜⠟⡆⣃⢙⢊⡏⢚⢣⣱⣔⢛⣏⡽⢻⡨⣆⢿⣩⠚⢊⡛⢷⢫⣼⠇⣁⢺⡙⣿⣼⢓⡯⢥⡎⢄⣲⡹⢦⡨⣯⢪⡌⣯⣂⣎⠝⡔⣹⢍⢩⠍⠐⡆⢋⠘⠒⠉⢬⠌⡮⡆⡩⠃⠙⡖⠔⠭⣶⡜⡶⢹⣴⢙⠇⢺⣋⡈⢄⣫⣳⢯⠜⣱⡞⣼⣏⡷⣤⢒⠧⣑⢞⡺⢙⣎⣛⡕⣚⡰⠦⣕⢷⢡⢧⢬⢝⣯⢆⠤⡄⡻⡤⢓⡗⢬⡞⣓⠞⣼⠝⡊⢁⢺⢘⡶⣨⣞⢆⡃⢓⢺⠠⣏⢦⣆⢚⣾⠊⡃⡌⡩⣟⡃⠂⡖⣦⣡⣊⢏⡇⡳⠞⠻⠂⢾⡜⢁⣉⠒⡾⣄⡸⡄⢔⣩⡰⣱⢕⣹⣱⣑⡁⣃⡤⢼⠷⢛⢂⠿⠎⢻⢁⢗⡇⣂⡗⠆⢉⢮⡝⡁⣘⠙⢄⣮⢣⡌⣱⣸⠌⣔⡘⢡⢛⢄⠸⠞⡱⠀⠼⣥⡋⣟⣖⠔⣇⡴⡰⡂⣯⡌⡃⠮⠥⠓⡰⣫⣲⡧⢟⣓⣄⢩⣆⡷⢄⢊⡞⢎⡬⣭⠍⡛⣅⢤⠖⡽⢋⠞⣥⣙⡅⡘⢢⣛⡔⢘⣐⢒⠛⢈⡘⢐⡃⡐⠷⡯⡝⣐⠗⣣⣟⢌⡺⠤⣸⡃⢀⢶⠤⡇⢰⡰⠖⣠⢓⡱⠋⠠⣶⡪⠀⠋⠔⣝⠈⣡⢄⢽⡻⠬⠀⢄⠰⡳⢺⢏⢝⢹⠿⢎⡞⠺⣦⢑⢛⡉⣫⡺⠾⡃⡚⠊"
+  },
+  {
+   "name": "wrap 4",
+   "hex": "00010203040506070809",
+   "wrap": 4,
+   "text": "⠀⠁⠂⠃\n⠄⠅⠆⠇\n⠈⠉"
+  },
+  {
+   "name": "wrap exact multiple has no trailing LF",
+   "hex": "0001020304050607",
+   "wrap": 4,
+   "text": "⠀⠁⠂⠃\n⠄⠅⠆⠇"
+  },
+  {
+   "name": "wrap 1",
+   "hex": "0102",
+   "wrap": 1,
+   "text": "⠁\n⠂"
+  },
+  {
+   "name": "wrap empty",
+   "hex": "",
+   "wrap": 3,
+   "text": ""
+  }
+ ],
+ "decode_valid": [
+  {
+   "name": "CRLF in wrapped mode",
+   "text": "⠁⠂\r\n⠃",
+   "wrapped": true,
+   "hex": "010203"
+  },
+  {
+   "name": "trailing LF",
+   "text": "⠁\n",
+   "wrapped": true,
+   "hex": "01"
+  },
+  {
+   "name": "leading and blank lines",
+   "text": "\n\n⠁\n\n⠂\r\n",
+   "wrapped": true,
+   "hex": "0102"
+  },
+  {
+   "name": "only line breaks",
+   "text": "\n\r\n",
+   "wrapped": true,
+   "hex": ""
+  }
+ ],
+ "invalid_decode": [
+  {
+   "name": "LF in strict mode",
+   "text": "⠁\n⠂",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 1
+  },
+  {
+   "name": "space",
+   "text": "⠁ ⠂",
+   "wrapped": true,
+   "error": "E_BYTES_CHAR",
+   "position": 1
+  },
+  {
+   "name": "ordinary space is not U+2800",
+   "text": " ",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 0
+  },
+  {
+   "name": "ASCII letter",
+   "text": "A",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 0
+  },
+  {
+   "name": "just above the block",
+   "text": "⣿⤀",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 1
+  },
+  {
+   "name": "just below the block",
+   "text": "⟿",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 0
+  },
+  {
+   "name": "BOM",
+   "text": "\ufeff⠁",
+   "wrapped": true,
+   "error": "E_BYTES_CHAR",
+   "position": 0
+  },
+  {
+   "name": "lone CR",
+   "text": "⠁\r⠂",
+   "wrapped": true,
+   "error": "E_BYTES_CHAR",
+   "position": 1
+  },
+  {
+   "name": "CR at end",
+   "text": "⠁\r",
+   "wrapped": true,
+   "error": "E_BYTES_CHAR",
+   "position": 1
+  },
+  {
+   "name": "LF CR",
+   "text": "⠁\n\r",
+   "wrapped": true,
+   "error": "E_BYTES_CHAR",
+   "position": 2
+  },
+  {
+   "name": "tab in wrapped mode",
+   "text": "⠁\t",
+   "wrapped": true,
+   "error": "E_BYTES_CHAR",
+   "position": 1
+  },
+  {
+   "name": "line separator",
+   "text": "\u2028",
+   "wrapped": true,
+   "error": "E_BYTES_CHAR",
+   "position": 0
+  },
+  {
+   "name": "astral after two cells",
+   "text": "⠁⠂😀",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 2
+  },
+  {
+   "name": "position counts code points",
+   "text": "😀",
+   "wrapped": true,
+   "error": "E_BYTES_CHAR",
+   "position": 0
+  },
+  {
+   "name": "combining mark",
+   "text": "⠁\u0301",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 1
+  },
+  {
+   "name": "no-break space",
+   "text": " ",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 0
+  },
+  {
+   "name": "zero width joiner",
+   "text": "⠁\u200d⠂",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 1
+  },
+  {
+   "name": "bidi override",
+   "text": "\u202e⠁",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 0
+  },
+  {
+   "name": "lone surrogate",
+   "text": "⠁\udc00",
+   "wrapped": false,
+   "error": "E_BYTES_CHAR",
+   "position": 1
+  },
+  {
+   "name": "16 MiB + 1 cells",
+   "gen": {
+    "repeat": "⠀",
+    "count": 16777217
+   },
+   "wrapped": false,
+   "error": "E_TOO_LARGE"
+  }
+ ],
+ "invalid_encode": [
+  {
+   "name": "wrap 0",
+   "hex": "00",
+   "wrap": 0,
+   "error": "E_WRAP"
+  },
+  {
+   "name": "negative wrap",
+   "hex": "00",
+   "wrap": -1,
+   "error": "E_WRAP"
+  },
+  {
+   "name": "16 MiB + 1 bytes",
+   "gen": {
+    "repeat_hex": "00",
+    "count": 16777217
+   },
+   "error": "E_TOO_LARGE"
+  }
+ ],
+ "limits": {
+  "max_bytes": 16777216
+ }
+}

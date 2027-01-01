@@ -1,0 +1,12 @@
+{
+  "name": "aescii",
+  "version": "0.1.0",
+  "description": "«æscii» · ASCII for the agentic code-mode era (JavaScript reference, no dependencies)",
+  "type": "module",
+  "main": "aescii.mjs",
+  "exports": "./aescii.mjs",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test.mjs" }
+}

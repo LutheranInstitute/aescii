@@ -1,0 +1,358 @@
+{
+ "valid": [
+  {
+   "name": "header only",
+   "log": "æscii-log 0.1\n",
+   "report": {
+    "commits": 0,
+    "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54",
+    "pending": 0
+   }
+  },
+  {
+   "name": "scoræ with undo",
+   "log": "æscii-log 0.1\nINTENT human \"título: scoræ\"\nPROPOSE agent set title \"scoræ\"\nCOMMIT host\nRECEIPT host 3d25efd610d6ff5eaad04bf0b0f3e831c68a3cd28c3737bc3b00951e45002be8\nPROPOSE agent set body \"scoræ\\n· partitura\"\nCOMMIT host\nRECEIPT host 3cd5af2f4492fecacb6f1a1292b8e298727e7cd835de3f4a8c23833f9c395d39\nUNDO human\nRECEIPT host 3d25efd610d6ff5eaad04bf0b0f3e831c68a3cd28c3737bc3b00951e45002be8\n",
+   "report": {
+    "commits": 2,
+    "undos": 1,
+    "receipt": "3d25efd610d6ff5eaad04bf0b0f3e831c68a3cd28c3737bc3b00951e45002be8",
+    "pending": 0
+   }
+  },
+  {
+   "name": "comments, blank lines, role ids",
+   "log": "æscii-log 0.1\n# a comment\n\nINTENT human:yael \"hola\"\nPROPOSE agent:codex-1 set title \"scoræ\"\nCOMMIT host:osw\nRECEIPT host:osw 3d25efd610d6ff5eaad04bf0b0f3e831c68a3cd28c3737bc3b00951e45002be8\n\n",
+   "report": {
+    "commits": 1,
+    "receipt": "3d25efd610d6ff5eaad04bf0b0f3e831c68a3cd28c3737bc3b00951e45002be8"
+   }
+  },
+  {
+   "name": "escapes and ZWJ emoji",
+   "log": "æscii-log 0.1\nINTENT human \"q\"\nPROPOSE agent set q \"dice \\\"hola\\\" \\\\ 👨\u200d👩\u200d👧\\nfin\"\nCOMMIT host\nRECEIPT host d7134e31bf65177c6d9e4ce5da77e723680bfd800a7a984f55f31a4323dd9556\n",
+   "report": {
+    "commits": 1,
+    "receipt": "d7134e31bf65177c6d9e4ce5da77e723680bfd800a7a984f55f31a4323dd9556"
+   }
+  },
+  {
+   "name": "set then clear in one commit",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nPROPOSE agent set tmp \"t\"\nPROPOSE agent set b \"2\"\nPROPOSE agent clear tmp\nCOMMIT host\nRECEIPT host e701a10a7fb2feabadb4ffc1a6b315e7f598e80dc6bb9ee3da0bbdd1b1a66147\n",
+   "report": {
+    "commits": 1,
+    "receipt": "e701a10a7fb2feabadb4ffc1a6b315e7f598e80dc6bb9ee3da0bbdd1b1a66147"
+   }
+  },
+  {
+   "name": "hold then pending at end",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nHOLD host \"tests failed\"\nPROPOSE agent set a \"2\"\n",
+   "report": {
+    "commits": 0,
+    "holds": 1,
+    "pending": 1,
+    "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+   }
+  },
+  {
+   "name": "no final newline",
+   "log": "æscii-log 0.1\nINTENT human \"x\"",
+   "report": {
+    "commits": 0,
+    "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+   }
+  },
+  {
+   "name": "undo back to empty",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set title \"scoræ\"\nCOMMIT host\nRECEIPT host 3d25efd610d6ff5eaad04bf0b0f3e831c68a3cd28c3737bc3b00951e45002be8\nINTENT human \"more\"\nPROPOSE agent set body \"scoræ\\n· partitura\"\nCOMMIT host\nRECEIPT host 3cd5af2f4492fecacb6f1a1292b8e298727e7cd835de3f4a8c23833f9c395d39\nUNDO human\nRECEIPT host 3d25efd610d6ff5eaad04bf0b0f3e831c68a3cd28c3737bc3b00951e45002be8\nUNDO human\nRECEIPT host f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54\n",
+   "report": {
+    "commits": 2,
+    "undos": 2,
+    "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+   }
+  },
+  {
+   "name": "empty HOLD reason and empty value",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nHOLD host \"\"\nPROPOSE agent set e \"\"\nCOMMIT host\nRECEIPT host b66d547a0e0a07ceb59282200057fb150cb508e5f81f7bf02c6a9b58f938250c\n",
+   "report": {
+    "commits": 1,
+    "holds": 1
+   }
+  }
+ ],
+ "invalid": [
+  {
+   "name": "empty file",
+   "log": "",
+   "error": "E_LOG_HEADER",
+   "line": 1
+  },
+  {
+   "name": "wrong header",
+   "log": "ascii-log 0.1\n",
+   "error": "E_LOG_HEADER",
+   "line": 1
+  },
+  {
+   "name": "future version",
+   "log": "æscii-log 0.2\n",
+   "error": "E_LOG_HEADER",
+   "line": 1
+  },
+  {
+   "name": "BOM",
+   "log": "\ufeffæscii-log 0.1\n",
+   "error": "E_TEXT_BOM",
+   "line": 1
+  },
+  {
+   "name": "CRLF",
+   "log": "æscii-log 0.1\r\n",
+   "error": "E_TEXT_CONTROL",
+   "line": 1
+  },
+  {
+   "name": "tab",
+   "log": "æscii-log 0.1\nINTENT\thuman \"x\"\n",
+   "error": "E_TEXT_CONTROL",
+   "line": 2
+  },
+  {
+   "name": "unknown verb",
+   "log": "æscii-log 0.1\nAPPLY host\n",
+   "error": "E_LOG_VERB",
+   "line": 2
+  },
+  {
+   "name": "lowercase verb",
+   "log": "æscii-log 0.1\nintent human \"x\"\n",
+   "error": "E_LOG_VERB",
+   "line": 2
+  },
+  {
+   "name": "agent states intent",
+   "log": "æscii-log 0.1\nINTENT agent \"x\"\n",
+   "error": "E_LOG_ROLE_VERB",
+   "line": 2
+  },
+  {
+   "name": "agent undoes",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nUNDO agent\n",
+   "error": "E_LOG_ROLE_VERB",
+   "line": 3
+  },
+  {
+   "name": "human proposes",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE human set a \"1\"\n",
+   "error": "E_LOG_ROLE_VERB",
+   "line": 3
+  },
+  {
+   "name": "agent commits",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nCOMMIT agent\n",
+   "error": "E_LOG_ROLE_VERB",
+   "line": 4
+  },
+  {
+   "name": "agent writes receipt",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nCOMMIT host\nRECEIPT agent f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54\n",
+   "error": "E_LOG_ROLE_VERB",
+   "line": 5
+  },
+  {
+   "name": "unknown role",
+   "log": "æscii-log 0.1\nINTENT robot \"x\"\n",
+   "error": "E_LOG_ROLE",
+   "line": 2
+  },
+  {
+   "name": "empty role id",
+   "log": "æscii-log 0.1\nINTENT human: \"x\"\n",
+   "error": "E_LOG_ROLE",
+   "line": 2
+  },
+  {
+   "name": "double space",
+   "log": "æscii-log 0.1\nINTENT  human \"x\"\n",
+   "error": "E_LOG_ROLE",
+   "line": 2
+  },
+  {
+   "name": "trailing space",
+   "log": "æscii-log 0.1\nCOMMIT host \n",
+   "error": "E_LOG_SPACE",
+   "line": 2
+  },
+  {
+   "name": "empty intent",
+   "log": "æscii-log 0.1\nINTENT human \"\"\n",
+   "error": "E_LOG_EMPTY_INTENT",
+   "line": 2
+  },
+  {
+   "name": "propose before intent",
+   "log": "æscii-log 0.1\nPROPOSE agent set a \"1\"\n",
+   "error": "E_LOG_NO_INTENT",
+   "line": 2
+  },
+  {
+   "name": "empty commit",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nCOMMIT host\n",
+   "error": "E_DOC_EMPTY_COMMIT",
+   "line": 3
+  },
+  {
+   "name": "commit clears missing key",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent clear a\nCOMMIT host\n",
+   "error": "E_DOC_CLEAR_MISSING",
+   "line": 4
+  },
+  {
+   "name": "missing receipt at end",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nCOMMIT host\n",
+   "error": "E_LOG_MISSING_RECEIPT",
+   "line": 5
+  },
+  {
+   "name": "blank line before receipt",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nCOMMIT host\n\nRECEIPT host e5c15da89e3232a7f7d166560bbe7a41779ab526af9e20f2aa0a0122c28f8343\n",
+   "error": "E_LOG_MISSING_RECEIPT",
+   "line": 5
+  },
+  {
+   "name": "receipt mismatch",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nCOMMIT host\nRECEIPT host f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54\n",
+   "error": "E_LOG_RECEIPT_MISMATCH",
+   "line": 5
+  },
+  {
+   "name": "uppercase receipt",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nCOMMIT host\nRECEIPT host E5C15DA89E3232A7F7D166560BBE7A41779AB526AF9E20F2AA0A0122C28F8343\n",
+   "error": "E_LOG_SYNTAX",
+   "line": 5
+  },
+  {
+   "name": "receipt without commit",
+   "log": "æscii-log 0.1\nRECEIPT host f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54\n",
+   "error": "E_LOG_STATE",
+   "line": 2
+  },
+  {
+   "name": "nothing to undo",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nUNDO human\n",
+   "error": "E_LOG_NOTHING_TO_UNDO",
+   "line": 3
+  },
+  {
+   "name": "undo with pending",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nUNDO human\n",
+   "error": "E_LOG_STATE",
+   "line": 4
+  },
+  {
+   "name": "intent with pending",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"1\"\nINTENT human \"y\"\n",
+   "error": "E_LOG_STATE",
+   "line": 4
+  },
+  {
+   "name": "tab escape",
+   "log": "æscii-log 0.1\nINTENT human \"a\\tb\"\n",
+   "error": "E_LOG_ESCAPE",
+   "line": 2
+  },
+  {
+   "name": "unicode escape",
+   "log": "æscii-log 0.1\nINTENT human \"\\u0041\"\n",
+   "error": "E_LOG_ESCAPE",
+   "line": 2
+  },
+  {
+   "name": "unterminated literal",
+   "log": "æscii-log 0.1\nINTENT human \"abc\n",
+   "error": "E_LOG_SYNTAX",
+   "line": 2
+  },
+  {
+   "name": "backslash at end",
+   "log": "æscii-log 0.1\nINTENT human \"abc\\\n",
+   "error": "E_LOG_SYNTAX",
+   "line": 2
+  },
+  {
+   "name": "text after literal",
+   "log": "æscii-log 0.1\nINTENT human \"a\" b\n",
+   "error": "E_LOG_SYNTAX",
+   "line": 2
+  },
+  {
+   "name": "unquoted intent",
+   "log": "æscii-log 0.1\nINTENT human hola\n",
+   "error": "E_LOG_SYNTAX",
+   "line": 2
+  },
+  {
+   "name": "commit with argument",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nCOMMIT host now\n",
+   "error": "E_LOG_SYNTAX",
+   "line": 3
+  },
+  {
+   "name": "bad key",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set Title \"x\"\n",
+   "error": "E_DOC_KEY",
+   "line": 3
+  },
+  {
+   "name": "key too long",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk \"x\"\n",
+   "error": "E_DOC_KEY",
+   "line": 3
+  },
+  {
+   "name": "unknown op",
+   "log": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent put a \"x\"\n",
+   "error": "E_LOG_SYNTAX",
+   "line": 3
+  },
+  {
+   "name": "not NFC inside literal",
+   "log": "æscii-log 0.1\nINTENT human \"e\u0301\"\n",
+   "error": "E_TEXT_NOT_NFC",
+   "line": 2
+  },
+  {
+   "name": "bidi inside literal",
+   "log": "æscii-log 0.1\nINTENT human \"a\u202eb\"\n",
+   "error": "E_TEXT_BIDI",
+   "line": 2
+  },
+  {
+   "name": "line separator",
+   "log": "æscii-log 0.1\nINTENT human \"a\u2028b\"\n",
+   "error": "E_TEXT_SEPARATOR",
+   "line": 2
+  },
+  {
+   "name": "value too big",
+   "gen": {
+    "prefix": "æscii-log 0.1\nINTENT human \"x\"\nPROPOSE agent set a \"",
+    "repeat": "x",
+    "count": 65537,
+    "suffix": "\"\n"
+   },
+   "error": "E_DOC_VALUE_SIZE",
+   "line": 3
+  },
+  {
+   "name": "line too big",
+   "gen": {
+    "prefix": "æscii-log 0.1\n# ",
+    "repeat": "x",
+    "count": 262144,
+    "suffix": "\n"
+   },
+   "error": "E_TOO_LARGE",
+   "line": 2
+  }
+ ]
+}

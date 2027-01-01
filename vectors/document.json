@@ -1,0 +1,239 @@
+{
+ "note": "Scenario A's log is hand-written. Every implementation must also verify() its own log for B-F.",
+ "scenarios": [
+  {
+   "name": "A commit, hold, undo",
+   "steps": [
+    [
+     "intent",
+     "título: scoræ"
+    ],
+    [
+     "set",
+     "title",
+     "scoræ"
+    ],
+    [
+     "commit",
+     {
+      "status": "COMMIT",
+      "receipt": "3d25efd610d6ff5eaad04bf0b0f3e831c68a3cd28c3737bc3b00951e45002be8"
+     }
+    ],
+    [
+     "set",
+     "title",
+     "x\u202e"
+    ],
+    [
+     "commit",
+     {
+      "status": "HOLD",
+      "code": "E_TEXT_BIDI"
+     }
+    ],
+    [
+     "read",
+     "title",
+     "scoræ"
+    ],
+    [
+     "undo",
+     {
+      "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+     }
+    ]
+   ],
+   "log": "æscii-log 0.1\nINTENT human \"título: scoræ\"\nPROPOSE agent set title \"scoræ\"\nCOMMIT host\nRECEIPT host 3d25efd610d6ff5eaad04bf0b0f3e831c68a3cd28c3737bc3b00951e45002be8\nHOLD host \"E_TEXT_BIDI at proposal 1; 1 proposal(s) discarded\"\nUNDO human\nRECEIPT host f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54\n",
+   "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+  },
+  {
+   "name": "B no intent",
+   "steps": [
+    [
+     "set",
+     "a",
+     "1"
+    ],
+    [
+     "commit",
+     {
+      "status": "HOLD",
+      "code": "E_LOG_NO_INTENT"
+     }
+    ]
+   ],
+   "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+  },
+  {
+   "name": "C reads, clear missing, empty commit, undo",
+   "steps": [
+    [
+     "intent",
+     "x"
+    ],
+    [
+     "clear",
+     "a"
+    ],
+    [
+     "commit",
+     {
+      "status": "HOLD",
+      "code": "E_DOC_CLEAR_MISSING"
+     }
+    ],
+    [
+     "commit",
+     {
+      "status": "HOLD",
+      "code": "E_DOC_EMPTY_COMMIT"
+     }
+    ],
+    [
+     "set",
+     "k",
+     "v"
+    ],
+    [
+     "set",
+     "k",
+     "w"
+    ],
+    [
+     "read",
+     "k",
+     "w"
+    ],
+    [
+     "read",
+     "nope",
+     null
+    ],
+    [
+     "commit",
+     {
+      "status": "COMMIT",
+      "receipt": "f0a3b38b67cd9788c4985cb578c083e72f3d82163787c62e96fe93d1eb02f08b"
+     }
+    ],
+    [
+     "clear",
+     "k"
+    ],
+    [
+     "read",
+     "k",
+     null
+    ],
+    [
+     "commit",
+     {
+      "status": "COMMIT",
+      "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+     }
+    ],
+    [
+     "undo",
+     {
+      "receipt": "f0a3b38b67cd9788c4985cb578c083e72f3d82163787c62e96fe93d1eb02f08b"
+     }
+    ],
+    [
+     "undo",
+     {
+      "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+     }
+    ],
+    [
+     "undo",
+     {
+      "error": "E_LOG_NOTHING_TO_UNDO"
+     }
+    ]
+   ],
+   "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+  },
+  {
+   "name": "D too many proposals",
+   "steps": [
+    [
+     "intent",
+     "x"
+    ],
+    [
+     "set_repeat",
+     1025
+    ],
+    [
+     "commit",
+     {
+      "status": "HOLD",
+      "code": "E_DOC_TOO_MANY_OPS"
+     }
+    ]
+   ],
+   "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+  },
+  {
+   "name": "E value too big",
+   "steps": [
+    [
+     "intent",
+     "x"
+    ],
+    [
+     "set_big",
+     "a",
+     65537
+    ],
+    [
+     "commit",
+     {
+      "status": "HOLD",
+      "code": "E_DOC_VALUE_SIZE"
+     }
+    ]
+   ],
+   "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+  },
+  {
+   "name": "F bad key, then non-string value",
+   "steps": [
+    [
+     "intent_error",
+     "",
+     "E_LOG_EMPTY_INTENT"
+    ],
+    [
+     "intent",
+     "x"
+    ],
+    [
+     "set",
+     "Título",
+     "v"
+    ],
+    [
+     "commit",
+     {
+      "status": "HOLD",
+      "code": "E_DOC_KEY"
+     }
+    ],
+    [
+     "set_number",
+     "a"
+    ],
+    [
+     "commit",
+     {
+      "status": "HOLD",
+      "code": "E_TYPE"
+     }
+    ]
+   ],
+   "receipt": "f3216fe9b02acc41973ff07990a18520bd85294db2024f19ca67323af92d8e54"
+  }
+ ]
+}

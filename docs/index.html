@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>«æscii» · playground</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <h1>«æscii» <span>0.1</span></h1>
+  <p>ASCII para la era del code mode agéntico · <i>people read it, agents write it, machines run it</i></p>
+  <p class="small">Todo corre en tu navegador, sin red, sin CDN. <a href="https://github.com/LutheranInstitute/aescii">Código y SPEC</a></p>
+</header>
+
+<main>
+<section aria-labelledby="h-names">
+  <h2 id="h-names">Capa 2 · Nombres <small>names → slug</small></h2>
+  <label for="name-in">Nombre con æ</label>
+  <input id="name-in" value="scoræ" autocomplete="off" spellcheck="false">
+  <table>
+    <tr><th>github</th><td><output id="name-gh"></output></td></tr>
+    <tr><th>hf</th><td><output id="name-hf"></output></td></tr>
+  </table>
+  <label for="slug-in">Slug ASCII → nombre</label>
+  <input id="slug-in" value="a.erial" autocomplete="off" spellcheck="false">
+  <p><output id="slug-out"></output></p>
+</section>
+
+<section aria-labelledby="h-bytes">
+  <h2 id="h-bytes">Capa 1 · Bytes visibles <small>UTF-8 → braille</small></h2>
+  <label for="bytes-in">Texto (se codifica en UTF-8)</label>
+  <textarea id="bytes-in" rows="2" spellcheck="false">hola æ</textarea>
+  <p class="cells"><output id="bytes-out"></output></p>
+  <p class="small"><output id="bytes-hex"></output></p>
+  <label for="cells-in">Celdas braille → bytes (modo wrapped: acepta LF y CR LF)</label>
+  <textarea id="cells-in" rows="2" spellcheck="false">⡨⡯⡬⡡</textarea>
+  <p><output id="cells-out"></output></p>
+</section>
+
+<section aria-labelledby="h-log">
+  <h2 id="h-log">Capa 3 · Log <small>verify</small></h2>
+  <label for="log-in">Log æscii (INTENT · PROPOSE · HOLD · COMMIT · RECEIPT · UNDO)</label>
+  <textarea id="log-in" rows="12" spellcheck="false"></textarea>
+  <p><output id="log-out"></output></p>
+</section>
+</main>
+
+<footer>Yæl Méndez · #opensourceware · Lutheran Institute</footer>
+</body>
+</html>
