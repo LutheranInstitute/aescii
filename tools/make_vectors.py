@@ -259,6 +259,8 @@ R1 = doc_receipt(['title "scoræ"'])
 R2 = doc_receipt(['body "scoræ\\n· partitura"', 'title "scoræ"'])
 Rq = doc_receipt(['q "dice \\"hola\\" \\\\ 👨\u200d👩\u200d👧\\nfin"'])
 Rk = doc_receipt(['a "1"', 'b "2"'])
+Ra1 = doc_receipt(['a "1"'])
+Re = doc_receipt(['e ""'])  # no backslashes inside f-string braces: Python 3.10/3.11 reject them
 
 
 def L(*lines, end="\n"):
@@ -296,7 +298,7 @@ logs = {
                                                "UNDO human", f"RECEIPT host {E}"),
          "report": {"commits": 2, "undos": 2, "receipt": E}},
         {"name": "empty HOLD reason and empty value", "log": L('INTENT human "x"', 'HOLD host ""', 'PROPOSE agent set e ""',
-                                                              "COMMIT host", f"RECEIPT host {doc_receipt(['e \"\"'])}"),
+                                                              "COMMIT host", f"RECEIPT host {Re}"),
          "report": {"commits": 1, "holds": 1}},
     ],
     "invalid": [
@@ -327,12 +329,12 @@ logs = {
         {"name": "missing receipt at end", "log": L('INTENT human "x"', 'PROPOSE agent set a "1"', 'COMMIT host'),
          "error": "E_LOG_MISSING_RECEIPT", "line": 5},
         {"name": "blank line before receipt", "log": L('INTENT human "x"', 'PROPOSE agent set a "1"', 'COMMIT host', '',
-                                                       f'RECEIPT host {doc_receipt(["a \"1\""])}'),
+                                                       f'RECEIPT host {Ra1}'),
          "error": "E_LOG_MISSING_RECEIPT", "line": 5},
         {"name": "receipt mismatch", "log": L('INTENT human "x"', 'PROPOSE agent set a "1"', 'COMMIT host',
                                               f'RECEIPT host {E}'), "error": "E_LOG_RECEIPT_MISMATCH", "line": 5},
         {"name": "uppercase receipt", "log": L('INTENT human "x"', 'PROPOSE agent set a "1"', 'COMMIT host',
-                                               f'RECEIPT host {doc_receipt(["a \"1\""]).upper()}'),
+                                               f'RECEIPT host {Ra1.upper()}'),
          "error": "E_LOG_SYNTAX", "line": 5},
         {"name": "receipt without commit", "log": L(f'RECEIPT host {E}'), "error": "E_LOG_STATE", "line": 2},
         {"name": "nothing to undo", "log": L('INTENT human "x"', 'UNDO human'), "error": "E_LOG_NOTHING_TO_UNDO", "line": 3},

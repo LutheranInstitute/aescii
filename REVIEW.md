@@ -14,12 +14,13 @@ escapes a stated guarantee), **Medium** (resource exhaustion, broken ergonomics)
 | --- | --- | --- | --- | --- |
 | High | 3 | 3 | | |
 | Medium | 6 | 6 | | |
-| Low | 7 | 3 | | 4 |
+| Low | 8 | 4 | | 4 |
 | Info | 4 | | | 4 |
 | Spec | 7 | | 7 | |
 
 How the findings were found: the Python↔JS parity test (R-01), reading the runner as an attacker (R-02–R-05),
-measuring worst cases (R-06, R-07, R-09), and an exhaustive search over Unicode (R-10).
+measuring worst cases (R-06, R-07, R-09), an exhaustive search over Unicode (R-10), and the first CI run
+(R-28).
 
 ## Findings
 
@@ -114,6 +115,11 @@ UTF-8 validator so `E_TEXT_UTF8` reports the same byte offset as Python.
 Writing vectors with `ensure_ascii=False` put raw U+202E, combining marks and KELVIN SIGN into the JSON. **Fix:**
 the generator escapes invisible, combining and confusable characters, and `tests/test_repo.py` checks that every
 text file in the repository is strict æscii text.
+
+### R-28 · Low · Fixed — vector generator needed Python 3.12
+The first CI run failed on Python 3.10 and 3.11: `tools/make_vectors.py` put a backslash inside an f-string
+expression, which only Python 3.12+ (PEP 701) accepts. The package itself was fine. **Fix:** the receipts are
+computed outside the f-strings; the full suite was then run locally on 3.10, 3.11, 3.12 and 3.13 before pushing.
 
 ### R-20 · Low · Deferred — Unicode version skew
 NFC checks use the runtime's Unicode data (Python 3.10: 13.0; Node 22.24: 17.0). Code points unassigned in one
